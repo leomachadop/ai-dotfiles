@@ -1,0 +1,10 @@
+# Normalize all text files to LF so shell and PowerShell scripts behave
+# identically on Windows, Linux, and macOS.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.tar.gz binary
