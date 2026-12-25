@@ -42,7 +42,6 @@ Create a clean, validated pull request for the current branch.
   - **Summary**: concise bullets describing what changed and why.
   - **Validation**: checklist of the tests, linters, and manual checks actually run, with results.
   - A short note on anything intentionally left out or needing reviewer attention.
-- End the body with: `🤖 Generated with [Claude Code](https://claude.com/claude-code)`
 
 ## 7. Report
 
